@@ -4,10 +4,10 @@ Realiza peticiones asíncronas con Fetch a la API de FastAPI + MongoDB
 */
 
 // ANTES (Local):
-const API_URL = "http://127.0.0.1:8000/tareas";
+//const API_URL = "http://127.0.0.1:8000/tareas";
 
 // AHORA (Cuando tengas tu URL de Render, comenta la línea de arriba y descomenta esta):
-// const API_URL = "https://TU-URL-DE-RENDER.onrender.com/tareas";
+const API_URL = "https://proyecto-fullstack-adso-nube-ghtb.onrender.com/tareas";
 
 // Elementos del DOM
 const formTarea = document.getElementById("form-tarea");
